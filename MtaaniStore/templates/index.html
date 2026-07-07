@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+
+
+
+    {% load static %}
+
+
+    <style>
+
+h1{
+
+text-align: center;
+
+color: rgb(222, 8, 162);
+
+
+}
+
+img{
+
+width: 330px;
+height: 200px;
+
+}
+
+
+
+    </style>
+
+
+</head>
+<body>
+  
+  <h1>Welcome to MtaaniStore!</h1>  
+
+
+<a href="{% url 'about' %}"> About Us </a>
+
+
+<a href="{% url 'contact' %}"> Contact Us </a>
+
+
+<a href="{% url 'services' %}"> Apply Now! </a>
+
+
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et, quibusdam. Quisquam adipisci beatae dignissimos vero? Molestiae suscipit, provident tempora enim error optio qui eum consectetur nihil, autem, omnis numquam reiciendis?
+  Nisi quas iusto nesciunt officiis, tempora, quia reprehenderit ea nihil at harum consectetur amet error numquam earum ratione, modi aliquid dicta incidunt ipsam! Repellat corrupti adipisci voluptas ad, cupiditate dolor!
+  Vitae aliquam doloribus repellendus natus assumenda repudiandae ullam consequuntur sed, eligendi tempora! Maxime non blanditiis eos magnam, illum dolor. Quam quia quae corporis porro, non provident et labore distinctio nemo.</p>
+
+  <img src=" {% static 'images/images.jpg'     %}" alt="">
+
+
+
+</body>
+</html>
